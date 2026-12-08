@@ -7,6 +7,7 @@ rest of the application imports.
 """
 from __future__ import annotations
 
+import os
 from pathlib import Path
 from typing import Annotated
 
@@ -125,6 +126,8 @@ class Settings(BaseSettings):
 
     @property
     def STORAGE_DIR(self) -> Path:
+        if os.environ.get("VERCEL"):
+            return Path("/tmp/foodplate_vision/storage")
         return self.BASE_DIR / "storage"
 
     @property
