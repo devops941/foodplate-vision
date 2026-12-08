@@ -1,0 +1,42 @@
+{
+  "images": [
+    { "id": "img-1", "file_name": "plate1.jpg", "width": 600, "height": 400 },
+    { "id": "img-2", "file_name": "plate2.jpg", "width": 600, "height": 400 }
+  ],
+  "categories": [
+    { "id": 1, "name": "rice" },
+    { "id": 2, "name": "dal" },
+    { "id": 3, "name": "chapati" },
+    { "id": 4, "name": "curd" }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": "img-1",
+      "category_id": 1,
+      "bbox": [20, 20, 150, 150],
+      "segmentation": [[20, 20, 170, 20, 170, 170, 20, 170]]
+    },
+    {
+      "id": 2,
+      "image_id": "img-1",
+      "category_id": 2,
+      "bbox": [200, 30, 120, 120],
+      "segmentation": [[200, 30, 320, 30, 320, 150, 200, 150]]
+    },
+    {
+      "id": 3,
+      "image_id": "img-2",
+      "category_id": 3,
+      "bbox": [40, 40, 140, 140],
+      "segmentation": [[40, 40, 180, 40, 180, 180, 40, 180]]
+    },
+    {
+      "id": 4,
+      "image_id": "img-2",
+      "category_id": 4,
+      "bbox": [220, 60, 100, 100],
+      "segmentation": [[220, 60, 320, 60, 320, 160, 220, 160]]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+image_id,food,true_grams,pred_grams
+img-1,rice,180,165
+img-1,dal,150,160
+img-2,chapati,80,75
+img-2,curd,100,112

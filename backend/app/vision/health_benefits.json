@@ -1,0 +1,351 @@
+{
+  "nutrient_roles": [
+    {"key": "protein_g", "label": "Protein", "role": "Muscle maintenance, tissue repair, and satiety"},
+    {"key": "fibre_g", "label": "Fibre", "role": "Digestion, gut regularity, and steady fullness"},
+    {"key": "carbohydrate_g", "label": "Carbohydrates", "role": "Primary fuel for daily physical and brain activity"},
+    {"key": "total_fat_g", "label": "Dietary Fat", "role": "Concentrated energy and absorption of fat-soluble vitamins"},
+    {"key": "iron_mg", "label": "Iron", "role": "Oxygen transport in red blood cells and energy metabolism"},
+    {"key": "calcium_mg", "label": "Calcium", "role": "Strong bones, teeth, and normal muscle function"},
+    {"key": "magnesium_mg", "label": "Magnesium", "role": "Muscle relaxation, nerve function, and energy production"},
+    {"key": "potassium_mg", "label": "Potassium", "role": "Fluid balance and normal muscle and heart function"},
+    {"key": "zinc_mg", "label": "Zinc", "role": "Immune support, skin repair, and enzyme activity"},
+    {"key": "vitamin_a_ug", "label": "Vitamin A", "role": "Normal vision, skin health, and immune function"},
+    {"key": "vitamin_c_mg", "label": "Vitamin C", "role": "Immunity, collagen synthesis, and iron absorption"},
+    {"key": "vitamin_d_ug", "label": "Vitamin D", "role": "Calcium absorption and bone strength"},
+    {"key": "vitamin_b12_ug", "label": "Vitamin B12", "role": "Red blood cell formation and nervous system support"},
+    {"key": "folate_ug", "label": "Folate", "role": "Cell renewal and healthy blood cell formation"},
+    {"key": "water_g", "label": "Water", "role": "Hydration, nutrient transport, and temperature regulation"}
+  ],
+  "foods": {
+    "rice": {
+      "display": "Rice",
+      "notes": [
+        {"note": "Provides easily digestible carbohydrates for quick daily energy.", "nutrients": ["carbohydrate_g", "energy_kcal"], "source": "IFCT 2017 (NIN) / ICMR Dietary Guidelines"},
+        {"note": "Naturally low in fat and sodium, making it a gentle staple base.", "nutrients": ["total_fat_g", "sodium_mg"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "chapati": {
+      "display": "Chapati",
+      "notes": [
+        {"note": "Whole-wheat flour provides dietary fibre that supports digestion and fullness.", "nutrients": ["fibre_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Supplies steady complex carbohydrates along with iron and magnesium.", "nutrients": ["carbohydrate_g", "iron_mg", "magnesium_mg"], "source": "ICMR Dietary Guidelines for Indians"}
+      ]
+    },
+    "dal": {
+      "display": "Dal",
+      "notes": [
+        {"note": "Good plant protein and fibre; supports fullness and digestion.", "nutrients": ["protein_g", "fibre_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Rich in folate and iron, which support blood cell formation and oxygen transport.", "nutrients": ["folate_ug", "iron_mg"], "source": "USDA FoodData Central / NIH ODS"},
+        {"note": "Provides potassium and magnesium for everyday muscle and nerve function.", "nutrients": ["potassium_mg", "magnesium_mg"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "sambar": {
+      "display": "Sambar",
+      "notes": [
+        {"note": "Combines lentils and vegetables for plant protein, fibre, and hydration.", "nutrients": ["protein_g", "fibre_g", "water_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Vegetables and spices contribute vitamin A, vitamin C, and potassium.", "nutrients": ["vitamin_a_ug", "vitamin_c_mg", "potassium_mg"], "source": "ICMR-NIN Food Composition Tables"}
+      ]
+    },
+    "idli": {
+      "display": "Idli",
+      "notes": [
+        {"note": "Steamed fermented rice-lentil batter offers light, easily digestible energy.", "nutrients": ["carbohydrate_g", "protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Low in fat while contributing B-vitamins like folate from fermentation.", "nutrients": ["total_fat_g", "folate_ug"], "source": "ICMR Dietary Guidelines for Indians"}
+      ]
+    },
+    "dosa": {
+      "display": "Dosa",
+      "notes": [
+        {"note": "Rice and urad dal blend supplies carbohydrates and complementary plant protein.", "nutrients": ["carbohydrate_g", "protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Contains modest iron and magnesium from fermented lentils.", "nutrients": ["iron_mg", "magnesium_mg"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "paneer_curry": {
+      "display": "Paneer Curry",
+      "notes": [
+        {"note": "Paneer provides complete dairy protein for muscle maintenance and satiety.", "nutrients": ["protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "High in calcium and vitamin A, supporting bone strength and vision.", "nutrients": ["calcium_mg", "vitamin_a_ug"], "source": "NIH ODS / IFCT 2017 (NIN)"}
+      ]
+    },
+    "chicken_curry": {
+      "display": "Chicken Curry",
+      "notes": [
+        {"note": "Rich source of high-quality animal protein for tissue repair and fullness.", "nutrients": ["protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Supplies zinc, iron, and vitamin B12 for immune and energy support.", "nutrients": ["zinc_mg", "iron_mg", "vitamin_b12_ug"], "source": "USDA FoodData Central / NIH ODS"}
+      ]
+    },
+    "egg": {
+      "display": "Egg",
+      "notes": [
+        {"note": "Complete, bioavailable protein supporting muscle maintenance and satiety.", "nutrients": ["protein_g"], "source": "USDA FoodData Central"},
+        {"note": "Provides vitamin D, vitamin B12, and vitamin A for bone, nerve, and vision health.", "nutrients": ["vitamin_d_ug", "vitamin_b12_ug", "vitamin_a_ug"], "source": "NIH Office of Dietary Supplements"}
+      ]
+    },
+    "curd": {
+      "display": "Curd / Yogurt",
+      "notes": [
+        {"note": "Good source of calcium and protein for bone health and muscle support.", "nutrients": ["calcium_mg", "protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Contains vitamin B12 and water, contributing to hydration and daily nutrition.", "nutrients": ["vitamin_b12_ug", "water_g"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "salad": {
+      "display": "Salad",
+      "notes": [
+        {"note": "High water and fibre content adds volume and supports digestion with few calories.", "nutrients": ["water_g", "fibre_g"], "source": "USDA FoodData Central"},
+        {"note": "Rich in vitamin A, vitamin C, and folate for immunity and iron absorption.", "nutrients": ["vitamin_a_ug", "vitamin_c_mg", "folate_ug"], "source": "NIH Office of Dietary Supplements"}
+      ]
+    },
+    "banana": {
+      "display": "Banana",
+      "notes": [
+        {"note": "Rich in potassium, supporting normal fluid balance and muscle function.", "nutrients": ["potassium_mg"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Provides natural carbohydrates and dietary fibre for steady energy.", "nutrients": ["carbohydrate_g", "fibre_g"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "apple": {
+      "display": "Apple",
+      "notes": [
+        {"note": "Provides soluble and insoluble fibre that supports digestion and fullness.", "nutrients": ["fibre_g"], "source": "USDA FoodData Central"},
+        {"note": "High water content and natural vitamin C contribute to hydration and wellness.", "nutrients": ["water_g", "vitamin_c_mg"], "source": "NIH Office of Dietary Supplements"}
+      ]
+    },
+    "orange": {
+      "display": "Orange",
+      "notes": [
+        {"note": "Excellent source of vitamin C, supporting immunity and plant-iron absorption.", "nutrients": ["vitamin_c_mg"], "source": "IFCT 2017 (NIN) / NIH ODS"},
+        {"note": "Provides dietary fibre, potassium, and folate with high water content.", "nutrients": ["fibre_g", "potassium_mg", "folate_ug"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "bread": {
+      "display": "Bread",
+      "notes": [
+        {"note": "Supplies carbohydrates for quick energy and fortified B-vitamins like folate.", "nutrients": ["carbohydrate_g", "folate_ug"], "source": "USDA FoodData Central"},
+        {"note": "Provides modest protein and iron depending on flour fortification.", "nutrients": ["protein_g", "iron_mg"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "pizza": {
+      "display": "Pizza",
+      "notes": [
+        {"note": "Cheese topping contributes calcium and protein for bones and muscle support.", "nutrients": ["calcium_mg", "protein_g"], "source": "USDA FoodData Central"},
+        {"note": "Crust and sauce provide energy-yielding carbohydrates and modest iron.", "nutrients": ["carbohydrate_g", "iron_mg"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "sandwich": {
+      "display": "Sandwich",
+      "notes": [
+        {"note": "Combines carbohydrates, protein, and vegetable fibre for balanced energy.", "nutrients": ["carbohydrate_g", "protein_g", "fibre_g"], "source": "USDA FoodData Central"},
+        {"note": "Vegetable fillings add vitamin C and folate.", "nutrients": ["vitamin_c_mg", "folate_ug"], "source": "NIH Office of Dietary Supplements"}
+      ]
+    },
+    "burger": {
+      "display": "Burger",
+      "notes": [
+        {"note": "Patty provides protein, iron, and zinc for muscle and immune support.", "nutrients": ["protein_g", "iron_mg", "zinc_mg"], "source": "USDA FoodData Central"},
+        {"note": "Bun supplies carbohydrates and vitamin B12 comes from animal-based fillings.", "nutrients": ["carbohydrate_g", "vitamin_b12_ug"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "pasta": {
+      "display": "Pasta",
+      "notes": [
+        {"note": "Provides complex carbohydrates for sustained physical energy.", "nutrients": ["carbohydrate_g"], "source": "USDA FoodData Central"},
+        {"note": "Contributes modest plant protein and iron.", "nutrients": ["protein_g", "iron_mg"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "noodles": {
+      "display": "Noodles",
+      "notes": [
+        {"note": "Supplies quick-release carbohydrates for daily energy needs.", "nutrients": ["carbohydrate_g"], "source": "USDA FoodData Central"},
+        {"note": "Provides small amounts of protein and magnesium.", "nutrients": ["protein_g", "magnesium_mg"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "fried_rice": {
+      "display": "Fried Rice",
+      "notes": [
+        {"note": "Provides energy from carbohydrates and cooking fats.", "nutrients": ["carbohydrate_g", "total_fat_g"], "source": "USDA FoodData Central"},
+        {"note": "Mixed vegetables add small amounts of vitamin A and fibre.", "nutrients": ["vitamin_a_ug", "fibre_g"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "biryani": {
+      "display": "Biryani",
+      "notes": [
+        {"note": "Combines rice carbohydrates with protein from meat, egg, or legumes.", "nutrients": ["carbohydrate_g", "protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Spices and aromatics contribute iron, magnesium, and zinc.", "nutrients": ["iron_mg", "magnesium_mg", "zinc_mg"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "naan": {
+      "display": "Naan",
+      "notes": [
+        {"note": "Provides energy-dense carbohydrates and modest protein.", "nutrients": ["carbohydrate_g", "protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Supplies small amounts of calcium and iron from dairy and flour.", "nutrients": ["calcium_mg", "iron_mg"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "poha": {
+      "display": "Poha",
+      "notes": [
+        {"note": "Flattened rice offers light carbohydrates and notable iron.", "nutrients": ["carbohydrate_g", "iron_mg"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Often paired with lemon/onions, adding vitamin C to aid iron absorption.", "nutrients": ["vitamin_c_mg", "fibre_g"], "source": "ICMR Dietary Guidelines for Indians"}
+      ]
+    },
+    "upma": {
+      "display": "Upma",
+      "notes": [
+        {"note": "Semolina provides steady carbohydrates and moderate fibre.", "nutrients": ["carbohydrate_g", "fibre_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Vegetable additions contribute vitamin A and vitamin C.", "nutrients": ["vitamin_a_ug", "vitamin_c_mg"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "samosa": {
+      "display": "Samosa",
+      "notes": [
+        {"note": "Potato and pea filling provides potassium, fibre, and carbohydrates.", "nutrients": ["potassium_mg", "fibre_g", "carbohydrate_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Energy-dense snack due to pastry and frying oil.", "nutrients": ["energy_kcal", "total_fat_g"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "pakora": {
+      "display": "Pakora",
+      "notes": [
+        {"note": "Gram flour (besan) batter adds plant protein, fibre, and folate.", "nutrients": ["protein_g", "fibre_g", "folate_ug"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Vegetable core contributes vitamin C and potassium.", "nutrients": ["vitamin_c_mg", "potassium_mg"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "paratha": {
+      "display": "Paratha",
+      "notes": [
+        {"note": "Whole-wheat base supplies dietary fibre and magnesium.", "nutrients": ["fibre_g", "magnesium_mg"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Provides sustained energy from complex carbohydrates and fat.", "nutrients": ["carbohydrate_g", "total_fat_g"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "rajma": {
+      "display": "Rajma",
+      "notes": [
+        {"note": "Kidney beans are rich in plant protein and soluble fibre for fullness.", "nutrients": ["protein_g", "fibre_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "High in iron, folate, and potassium supporting blood and muscle health.", "nutrients": ["iron_mg", "folate_ug", "potassium_mg"], "source": "USDA FoodData Central / IFCT 2017"}
+      ]
+    },
+    "chole": {
+      "display": "Chole",
+      "notes": [
+        {"note": "Chickpeas provide plant protein and high dietary fibre for digestion.", "nutrients": ["protein_g", "fibre_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Good source of folate, iron, and zinc.", "nutrients": ["folate_ug", "iron_mg", "zinc_mg"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "fish_curry": {
+      "display": "Fish Curry",
+      "notes": [
+        {"note": "Lean, high-quality protein supporting muscle maintenance.", "nutrients": ["protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Rich in vitamin D and vitamin B12 for bone and nervous system health.", "nutrients": ["vitamin_d_ug", "vitamin_b12_ug"], "source": "NIH Office of Dietary Supplements"}
+      ]
+    },
+    "mutton_curry": {
+      "display": "Mutton Curry",
+      "notes": [
+        {"note": "Dense source of protein, zinc, and bioavailable iron.", "nutrients": ["protein_g", "zinc_mg", "iron_mg"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Provides vitamin B12 for red blood cell and nerve support.", "nutrients": ["vitamin_b12_ug"], "source": "NIH Office of Dietary Supplements"}
+      ]
+    },
+    "vegetable_curry": {
+      "display": "Vegetable Curry",
+      "notes": [
+        {"note": "Provides dietary fibre and water that support digestion and satiety.", "nutrients": ["fibre_g", "water_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Supplies vitamin A, vitamin C, and potassium from mixed vegetables.", "nutrients": ["vitamin_a_ug", "vitamin_c_mg", "potassium_mg"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "french_fries": {
+      "display": "French Fries",
+      "notes": [
+        {"note": "Potatoes contribute potassium, dietary fibre, and carbohydrates.", "nutrients": ["potassium_mg", "fibre_g", "carbohydrate_g"], "source": "USDA FoodData Central"},
+        {"note": "Provides energy from starch and frying fat.", "nutrients": ["energy_kcal", "total_fat_g"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "cake": {
+      "display": "Cake",
+      "notes": [
+        {"note": "Provides quick energy from carbohydrates and sugars.", "nutrients": ["carbohydrate_g", "energy_kcal"], "source": "USDA FoodData Central"},
+        {"note": "Contains modest calcium and vitamin A from milk and egg ingredients.", "nutrients": ["calcium_mg", "vitamin_a_ug"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "donut": {
+      "display": "Donut",
+      "notes": [
+        {"note": "Offers concentrated energy from carbohydrates and fats.", "nutrients": ["energy_kcal", "carbohydrate_g"], "source": "USDA FoodData Central"},
+        {"note": "Provides small amounts of iron and folate from enriched flour.", "nutrients": ["iron_mg", "folate_ug"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "ice_cream": {
+      "display": "Ice Cream",
+      "notes": [
+        {"note": "Dairy base provides calcium and vitamin A for bone and vision support.", "nutrients": ["calcium_mg", "vitamin_a_ug"], "source": "USDA FoodData Central"},
+        {"note": "Contains modest protein and potassium.", "nutrients": ["protein_g", "potassium_mg"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "grapes": {
+      "display": "Grapes",
+      "notes": [
+        {"note": "High water content supports hydration alongside natural fruit sugars.", "nutrients": ["water_g", "carbohydrate_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Provides potassium and modest vitamin C.", "nutrients": ["potassium_mg", "vitamin_c_mg"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "mango": {
+      "display": "Mango",
+      "notes": [
+        {"note": "Rich in vitamin A and vitamin C, supporting vision, skin, and immunity.", "nutrients": ["vitamin_a_ug", "vitamin_c_mg"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Contains folate, potassium, and dietary fibre.", "nutrients": ["folate_ug", "potassium_mg", "fibre_g"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "tomato": {
+      "display": "Tomato",
+      "notes": [
+        {"note": "High water content (94%) with vitamin C for immunity and iron absorption.", "nutrients": ["water_g", "vitamin_c_mg"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Provides potassium and vitamin A with very few calories.", "nutrients": ["potassium_mg", "vitamin_a_ug"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "ghee": {
+      "display": "Ghee",
+      "notes": [
+        {"note": "Concentrated energy source that aids absorption of fat-soluble vitamins.", "nutrients": ["total_fat_g", "energy_kcal"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Provides vitamin A, supporting vision and skin health.", "nutrients": ["vitamin_a_ug"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "olive_oil": {
+      "display": "Olive Oil",
+      "notes": [
+        {"note": "Provides dietary fat that helps absorb fat-soluble vitamins A and D.", "nutrients": ["total_fat_g"], "source": "USDA FoodData Central"},
+        {"note": "Low in saturated fat relative to total fat.", "nutrients": ["saturated_fat_g"], "source": "USDA FoodData Central"}
+      ]
+    },
+    "puri": {
+      "display": "Puri",
+      "notes": [
+        {"note": "Whole-wheat flour provides complex carbohydrates, dietary fibre, and magnesium.", "nutrients": ["carbohydrate_g", "fibre_g", "magnesium_mg"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Supplies iron and concentrated energy for active mornings.", "nutrients": ["iron_mg", "energy_kcal"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "pongal": {
+      "display": "Ven Pongal",
+      "notes": [
+        {"note": "Rice and moong dal blend provides complementary carbohydrates and plant protein.", "nutrients": ["carbohydrate_g", "protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Includes modest fibre, potassium, and vitamin A when prepared with ghee.", "nutrients": ["fibre_g", "potassium_mg", "vitamin_a_ug"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "vada": {
+      "display": "Medu Vada",
+      "notes": [
+        {"note": "Urad dal base offers plant protein, dietary fibre, and folate.", "nutrients": ["protein_g", "fibre_g", "folate_ug"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Contributes iron, magnesium, and potassium from black gram.", "nutrients": ["iron_mg", "magnesium_mg", "potassium_mg"], "source": "IFCT 2017 (NIN)"}
+      ]
+    },
+    "khichdi": {
+      "display": "Dal Khichdi",
+      "notes": [
+        {"note": "Gentle, easily digestible combination of rice carbohydrates and lentil protein.", "nutrients": ["carbohydrate_g", "protein_g"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Provides dietary fibre, folate, and hydration.", "nutrients": ["fibre_g", "folate_ug", "water_g"], "source": "ICMR Dietary Guidelines for Indians"}
+      ]
+    },
+    "uttapam": {
+      "display": "Uttapam",
+      "notes": [
+        {"note": "Fermented rice-lentil base supplies carbohydrates, plant protein, and folate.", "nutrients": ["carbohydrate_g", "protein_g", "folate_ug"], "source": "IFCT 2017 (NIN)"},
+        {"note": "Vegetable toppings add dietary fibre, vitamin A, and vitamin C.", "nutrients": ["fibre_g", "vitamin_a_ug", "vitamin_c_mg"], "source": "IFCT 2017 (NIN)"}
+      ]
+    }
+  }
+}

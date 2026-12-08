@@ -1,0 +1,26 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# SQLite / other local database files (kept as a catch-all; MongoDB is not file-based)
+*.db
+*.sqlite3
+
+# Uploaded images (keep the directory, ignore contents)
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Logs
+*.log

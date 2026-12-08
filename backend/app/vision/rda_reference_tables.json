@@ -1,0 +1,115 @@
+[
+  {
+    "code": "ICMR_NIN_2020",
+    "label": "ICMR-NIN 2020 RDA / EAR (India)",
+    "profiles": {
+      "male_adult_sedentary": {
+        "energy_kcal": 2110, "protein_g": 54, "carbohydrate_g": 280, "total_fat_g": 65,
+        "saturated_fat_g": 22, "fibre_g": 30, "total_sugar_g": 50,
+        "calcium_mg": 1000, "iron_mg": 19, "magnesium_mg": 440, "potassium_mg": 3500,
+        "sodium_mg": 2000, "zinc_mg": 17, "vitamin_a_ug": 1000, "vitamin_c_mg": 80,
+        "vitamin_d_ug": 15, "vitamin_b12_ug": 2.2, "folate_ug": 300, "water_g": 2500
+      },
+      "male_adult_moderate": {
+        "energy_kcal": 2710, "protein_g": 54, "carbohydrate_g": 360, "total_fat_g": 80,
+        "saturated_fat_g": 25, "fibre_g": 38, "total_sugar_g": 50,
+        "calcium_mg": 1000, "iron_mg": 19, "magnesium_mg": 440, "potassium_mg": 3500,
+        "sodium_mg": 2000, "zinc_mg": 17, "vitamin_a_ug": 1000, "vitamin_c_mg": 80,
+        "vitamin_d_ug": 15, "vitamin_b12_ug": 2.2, "folate_ug": 300, "water_g": 2800
+      },
+      "male_adult_heavy": {
+        "energy_kcal": 3470, "protein_g": 54, "carbohydrate_g": 460, "total_fat_g": 100,
+        "saturated_fat_g": 30, "fibre_g": 45, "total_sugar_g": 50,
+        "calcium_mg": 1000, "iron_mg": 19, "magnesium_mg": 440, "potassium_mg": 3700,
+        "sodium_mg": 2000, "zinc_mg": 17, "vitamin_a_ug": 1000, "vitamin_c_mg": 80,
+        "vitamin_d_ug": 15, "vitamin_b12_ug": 2.2, "folate_ug": 300, "water_g": 3200
+      },
+      "female_adult_sedentary": {
+        "energy_kcal": 1660, "protein_g": 46, "carbohydrate_g": 220, "total_fat_g": 55,
+        "saturated_fat_g": 18, "fibre_g": 25, "total_sugar_g": 45,
+        "calcium_mg": 1000, "iron_mg": 29, "magnesium_mg": 370, "potassium_mg": 3500,
+        "sodium_mg": 2000, "zinc_mg": 13.2, "vitamin_a_ug": 840, "vitamin_c_mg": 65,
+        "vitamin_d_ug": 15, "vitamin_b12_ug": 2.2, "folate_ug": 220, "water_g": 2200
+      },
+      "female_adult_moderate": {
+        "energy_kcal": 2130, "protein_g": 46, "carbohydrate_g": 285, "total_fat_g": 65,
+        "saturated_fat_g": 22, "fibre_g": 30, "total_sugar_g": 50,
+        "calcium_mg": 1000, "iron_mg": 29, "magnesium_mg": 370, "potassium_mg": 3500,
+        "sodium_mg": 2000, "zinc_mg": 13.2, "vitamin_a_ug": 840, "vitamin_c_mg": 65,
+        "vitamin_d_ug": 15, "vitamin_b12_ug": 2.2, "folate_ug": 220, "water_g": 2500
+      },
+      "female_adult_heavy": {
+        "energy_kcal": 2720, "protein_g": 46, "carbohydrate_g": 360, "total_fat_g": 80,
+        "saturated_fat_g": 25, "fibre_g": 36, "total_sugar_g": 50,
+        "calcium_mg": 1000, "iron_mg": 29, "magnesium_mg": 370, "potassium_mg": 3500,
+        "sodium_mg": 2000, "zinc_mg": 13.2, "vitamin_a_ug": 840, "vitamin_c_mg": 65,
+        "vitamin_d_ug": 15, "vitamin_b12_ug": 2.2, "folate_ug": 220, "water_g": 2900
+      }
+    },
+    "upper_limits": {
+      "energy_kcal": 3000,
+      "total_fat_g": 90,
+      "saturated_fat_g": 22,
+      "total_sugar_g": 50,
+      "sodium_mg": 2000,
+      "calcium_mg": 2500,
+      "iron_mg": 45,
+      "zinc_mg": 40,
+      "vitamin_a_ug": 3000,
+      "vitamin_c_mg": 2000,
+      "vitamin_d_ug": 100
+    }
+  },
+  {
+    "code": "WHO",
+    "label": "WHO / FAO Daily Reference",
+    "profiles": {
+      "default": {
+        "energy_kcal": 2000, "protein_g": 50, "carbohydrate_g": 275, "total_fat_g": 65,
+        "saturated_fat_g": 20, "fibre_g": 28, "total_sugar_g": 50,
+        "calcium_mg": 1000, "iron_mg": 18, "magnesium_mg": 310, "potassium_mg": 3510,
+        "sodium_mg": 2000, "zinc_mg": 14, "vitamin_a_ug": 600, "vitamin_c_mg": 45,
+        "vitamin_d_ug": 10, "vitamin_b12_ug": 2.4, "folate_ug": 400, "water_g": 2500
+      }
+    },
+    "upper_limits": {
+      "energy_kcal": 2800,
+      "total_fat_g": 80,
+      "saturated_fat_g": 20,
+      "total_sugar_g": 50,
+      "sodium_mg": 2000,
+      "calcium_mg": 2500,
+      "iron_mg": 45,
+      "zinc_mg": 40,
+      "vitamin_a_ug": 3000,
+      "vitamin_c_mg": 2000,
+      "vitamin_d_ug": 100
+    }
+  },
+  {
+    "code": "US_DV",
+    "label": "US FDA Daily Values (2000 kcal)",
+    "profiles": {
+      "default": {
+        "energy_kcal": 2000, "protein_g": 50, "carbohydrate_g": 275, "total_fat_g": 78,
+        "saturated_fat_g": 20, "fibre_g": 28, "total_sugar_g": 50,
+        "calcium_mg": 1300, "iron_mg": 18, "magnesium_mg": 420, "potassium_mg": 4700,
+        "sodium_mg": 2300, "zinc_mg": 11, "vitamin_a_ug": 900, "vitamin_c_mg": 90,
+        "vitamin_d_ug": 20, "vitamin_b12_ug": 2.4, "folate_ug": 400, "water_g": 2700
+      }
+    },
+    "upper_limits": {
+      "energy_kcal": 2800,
+      "total_fat_g": 90,
+      "saturated_fat_g": 20,
+      "total_sugar_g": 50,
+      "sodium_mg": 2300,
+      "calcium_mg": 2500,
+      "iron_mg": 45,
+      "zinc_mg": 40,
+      "vitamin_a_ug": 3000,
+      "vitamin_c_mg": 2000,
+      "vitamin_d_ug": 100
+    }
+  }
+]

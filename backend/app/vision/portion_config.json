@@ -1,0 +1,370 @@
+{
+  "plate_presets_cm": [24, 26, 28],
+  "default_plate_diameter_cm": 26,
+  "reference_objects": {
+    "coin": {
+      "label": "Coin (25 mm)",
+      "width_mm": 25.0,
+      "height_mm": 25.0,
+      "uncertainty_pct": 12
+    },
+    "credit_card": {
+      "label": "Credit Card (85.6 × 54 mm)",
+      "width_mm": 85.6,
+      "height_mm": 54.0,
+      "uncertainty_pct": 8
+    },
+    "spoon": {
+      "label": "Spoon (160 mm)",
+      "width_mm": 160.0,
+      "height_mm": 35.0,
+      "uncertainty_pct": 15
+    }
+  },
+  "manual_unit_volumes_ml": {
+    "ml": 1.0,
+    "cups": 240.0,
+    "katori": 150.0
+  },
+  "shape_categories": {
+    "flat": {
+      "label": "Flat (area × thickness)",
+      "default_thickness_cm": 0.25,
+      "uncertainty_pct": 25
+    },
+    "mound": {
+      "label": "Mound (spherical cap)",
+      "default_height_cm": 2.5,
+      "uncertainty_pct": 25
+    },
+    "bowl_liquid": {
+      "label": "Bowl liquid (bowl volume × fill level)",
+      "default_bowl_volume_ml": 250.0,
+      "default_fill_level": 0.7,
+      "uncertainty_pct": 30
+    },
+    "discrete": {
+      "label": "Discrete pieces (count × unit weight)",
+      "default_unit_weight_g": 50.0,
+      "uncertainty_pct": 15
+    }
+  },
+  "foods": {
+    "rice": {
+      "shape": "mound",
+      "height_cm": 2.5,
+      "density_g_per_cm3": 0.86,
+      "serving_size_g": 150.0
+    },
+    "biryani": {
+      "shape": "mound",
+      "height_cm": 3.0,
+      "density_g_per_cm3": 0.82,
+      "serving_size_g": 200.0
+    },
+    "fried_rice": {
+      "shape": "mound",
+      "height_cm": 2.5,
+      "density_g_per_cm3": 0.78,
+      "serving_size_g": 180.0
+    },
+    "poha": {
+      "shape": "mound",
+      "height_cm": 2.0,
+      "density_g_per_cm3": 0.65,
+      "serving_size_g": 120.0
+    },
+    "upma": {
+      "shape": "mound",
+      "height_cm": 2.2,
+      "density_g_per_cm3": 0.75,
+      "serving_size_g": 130.0
+    },
+    "pasta": {
+      "shape": "mound",
+      "height_cm": 2.5,
+      "density_g_per_cm3": 0.68,
+      "serving_size_g": 160.0
+    },
+    "noodles": {
+      "shape": "mound",
+      "height_cm": 2.5,
+      "density_g_per_cm3": 0.62,
+      "serving_size_g": 150.0
+    },
+    "salad": {
+      "shape": "mound",
+      "height_cm": 2.0,
+      "density_g_per_cm3": null,
+      "serving_size_g": 80.0
+    },
+    "chapati": {
+      "shape": "flat",
+      "thickness_cm": 0.22,
+      "density_g_per_cm3": 0.92,
+      "serving_size_g": 40.0
+    },
+    "dosa": {
+      "shape": "flat",
+      "thickness_cm": 0.25,
+      "density_g_per_cm3": 0.85,
+      "serving_size_g": 85.0
+    },
+    "naan": {
+      "shape": "flat",
+      "thickness_cm": 0.45,
+      "density_g_per_cm3": 0.75,
+      "serving_size_g": 90.0
+    },
+    "paratha": {
+      "shape": "flat",
+      "thickness_cm": 0.35,
+      "density_g_per_cm3": 0.88,
+      "serving_size_g": 75.0
+    },
+    "bread": {
+      "shape": "flat",
+      "thickness_cm": 1.2,
+      "density_g_per_cm3": 0.32,
+      "serving_size_g": 30.0
+    },
+    "pizza": {
+      "shape": "flat",
+      "thickness_cm": 0.8,
+      "density_g_per_cm3": 0.72,
+      "serving_size_g": 120.0
+    },
+    "dal": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 220.0,
+      "fill_level": 0.75,
+      "density_g_per_cm3": 1.03,
+      "serving_size_g": 150.0
+    },
+    "sambar": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 220.0,
+      "fill_level": 0.75,
+      "density_g_per_cm3": 1.02,
+      "serving_size_g": 150.0
+    },
+    "curd": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 150.0,
+      "fill_level": 0.75,
+      "density_g_per_cm3": 1.04,
+      "serving_size_g": 100.0
+    },
+    "paneer_curry": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 240.0,
+      "fill_level": 0.7,
+      "density_g_per_cm3": 0.98,
+      "serving_size_g": 160.0
+    },
+    "chicken_curry": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 240.0,
+      "fill_level": 0.7,
+      "density_g_per_cm3": 1.01,
+      "serving_size_g": 170.0
+    },
+    "vegetable_curry": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 220.0,
+      "fill_level": 0.7,
+      "density_g_per_cm3": 0.96,
+      "serving_size_g": 150.0
+    },
+    "chole": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 220.0,
+      "fill_level": 0.7,
+      "density_g_per_cm3": 1.01,
+      "serving_size_g": 150.0
+    },
+    "rajma": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 220.0,
+      "fill_level": 0.7,
+      "density_g_per_cm3": 1.02,
+      "serving_size_g": 150.0
+    },
+    "fish_curry": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 240.0,
+      "fill_level": 0.7,
+      "density_g_per_cm3": 1.01,
+      "serving_size_g": 170.0
+    },
+    "mutton_curry": {
+      "shape": "bowl_liquid",
+      "bowl_volume_ml": 240.0,
+      "fill_level": 0.7,
+      "density_g_per_cm3": 1.02,
+      "serving_size_g": 170.0
+    },
+    "idli": {
+      "shape": "discrete",
+      "unit_weight_g": 45.0,
+      "density_g_per_cm3": 0.65,
+      "serving_size_g": 90.0
+    },
+    "egg": {
+      "shape": "discrete",
+      "unit_weight_g": 50.0,
+      "density_g_per_cm3": 1.03,
+      "serving_size_g": 50.0
+    },
+    "banana": {
+      "shape": "discrete",
+      "unit_weight_g": 118.0,
+      "density_g_per_cm3": 0.96,
+      "serving_size_g": 118.0
+    },
+    "apple": {
+      "shape": "discrete",
+      "unit_weight_g": 182.0,
+      "density_g_per_cm3": 0.82,
+      "serving_size_g": 182.0
+    },
+    "orange": {
+      "shape": "discrete",
+      "unit_weight_g": 131.0,
+      "density_g_per_cm3": 0.87,
+      "serving_size_g": 131.0
+    },
+    "samosa": {
+      "shape": "discrete",
+      "unit_weight_g": 65.0,
+      "density_g_per_cm3": 0.75,
+      "serving_size_g": 65.0
+    },
+    "pakora": {
+      "shape": "discrete",
+      "unit_weight_g": 30.0,
+      "density_g_per_cm3": 0.72,
+      "serving_size_g": 90.0
+    },
+    "burger": {
+      "shape": "discrete",
+      "unit_weight_g": 210.0,
+      "density_g_per_cm3": 0.65,
+      "serving_size_g": 210.0
+    },
+    "sandwich": {
+      "shape": "discrete",
+      "unit_weight_g": 150.0,
+      "density_g_per_cm3": 0.58,
+      "serving_size_g": 150.0
+    },
+    "donut": {
+      "shape": "discrete",
+      "unit_weight_g": 60.0,
+      "density_g_per_cm3": 0.45,
+      "serving_size_g": 60.0
+    },
+    "cake": {
+      "shape": "discrete",
+      "unit_weight_g": 85.0,
+      "density_g_per_cm3": 0.48,
+      "serving_size_g": 85.0
+    },
+    "mango": {
+      "shape": "discrete",
+      "unit_weight_g": 165.0,
+      "density_g_per_cm3": 0.94,
+      "serving_size_g": 165.0
+    },
+    "tomato": {
+      "shape": "discrete",
+      "unit_weight_g": 120.0,
+      "density_g_per_cm3": 0.95,
+      "serving_size_g": 120.0
+    },
+    "grapes": {
+      "shape": "mound",
+      "height_cm": 2.2,
+      "density_g_per_cm3": null,
+      "serving_size_g": 100.0
+    },
+    "french_fries": {
+      "shape": "mound",
+      "height_cm": 2.5,
+      "density_g_per_cm3": 0.42,
+      "serving_size_g": 115.0
+    },
+    "ice_cream": {
+      "shape": "mound",
+      "height_cm": 3.0,
+      "density_g_per_cm3": 0.55,
+      "serving_size_g": 85.0
+    },
+    "puri": {
+      "shape": "discrete",
+      "unit_weight_g": 30.0,
+      "density_g_per_cm3": 0.72,
+      "serving_size_g": 60.0
+    },
+    "pongal": {
+      "shape": "mound",
+      "height_cm": 2.5,
+      "density_g_per_cm3": 0.88,
+      "serving_size_g": 180.0
+    },
+    "vada": {
+      "shape": "discrete",
+      "unit_weight_g": 45.0,
+      "density_g_per_cm3": 0.78,
+      "serving_size_g": 90.0
+    },
+    "khichdi": {
+      "shape": "mound",
+      "height_cm": 2.5,
+      "density_g_per_cm3": 0.90,
+      "serving_size_g": 200.0
+    },
+    "uttapam": {
+      "shape": "flat",
+      "thickness_cm": 0.7,
+      "density_g_per_cm3": 0.82,
+      "serving_size_g": 110.0
+    },
+    "poriyal": {
+      "shape": "mound",
+      "height_cm": 2.0,
+      "density_g_per_cm3": 0.82,
+      "serving_size_g": 100.0
+    },
+    "spinach": {
+      "shape": "mound",
+      "height_cm": 1.8,
+      "density_g_per_cm3": 0.85,
+      "serving_size_g": 100.0
+    },
+    "okra": {
+      "shape": "mound",
+      "height_cm": 2.0,
+      "density_g_per_cm3": 0.75,
+      "serving_size_g": 100.0
+    },
+    "cabbage": {
+      "shape": "mound",
+      "height_cm": 2.0,
+      "density_g_per_cm3": 0.70,
+      "serving_size_g": 100.0
+    },
+    "french_beans": {
+      "shape": "mound",
+      "height_cm": 2.0,
+      "density_g_per_cm3": 0.78,
+      "serving_size_g": 100.0
+    },
+    "broccoli": {
+      "shape": "mound",
+      "height_cm": 2.5,
+      "density_g_per_cm3": 0.65,
+      "serving_size_g": 100.0
+    }
+  }
+}

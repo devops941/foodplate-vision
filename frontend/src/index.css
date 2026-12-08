@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Off-white fresh food-tech background (#FAFBF9) */
+    --background: 90 20% 98%;
+    --foreground: 155 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 155 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 155 25% 12%;
+
+    /* Primary: deep green (#1F7A4D) */
+    --primary: 150 59% 30%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary / Warm Accent (#F4A261) */
+    --secondary: 145 30% 93%;
+    --secondary-foreground: 150 59% 22%;
+
+    --muted: 140 16% 94%;
+    --muted-foreground: 155 12% 42%;
+
+    --accent: 27 87% 67%;
+    --accent-foreground: 20 35% 14%;
+
+    --destructive: 0 78% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 145 18% 88%;
+    --input: 145 18% 86%;
+    --ring: 150 59% 30%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 158 24% 8%;
+    --foreground: 140 20% 95%;
+
+    --card: 158 20% 11%;
+    --card-foreground: 140 20% 95%;
+
+    --popover: 158 20% 11%;
+    --popover-foreground: 140 20% 95%;
+
+    --primary: 150 55% 44%;
+    --primary-foreground: 158 30% 8%;
+
+    --secondary: 158 18% 18%;
+    --secondary-foreground: 140 20% 94%;
+
+    --muted: 158 18% 16%;
+    --muted-foreground: 145 12% 65%;
+
+    --accent: 27 80% 60%;
+    --accent-foreground: 20 35% 10%;
+
+    --destructive: 0 65% 42%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 158 16% 20%;
+    --input: 158 16% 22%;
+    --ring: 150 55% 44%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  *:focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 3px;
+  }
+}

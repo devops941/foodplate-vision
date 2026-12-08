@@ -1,0 +1,30 @@
+[
+  {
+    "image_id": "img-1",
+    "category_id": 1,
+    "bbox": [25, 25, 145, 145],
+    "score": 0.92,
+    "segmentation": [[25, 25, 170, 25, 170, 170, 25, 170]]
+  },
+  {
+    "image_id": "img-1",
+    "category_id": 2,
+    "bbox": [205, 35, 115, 115],
+    "score": 0.85,
+    "segmentation": [[205, 35, 320, 35, 320, 150, 205, 150]]
+  },
+  {
+    "image_id": "img-2",
+    "category_id": 3,
+    "bbox": [45, 45, 130, 130],
+    "score": 0.88,
+    "segmentation": [[45, 45, 175, 45, 175, 175, 45, 175]]
+  },
+  {
+    "image_id": "img-2",
+    "category_id": 4,
+    "bbox": [225, 65, 95, 95],
+    "score": 0.81,
+    "segmentation": [[225, 65, 320, 65, 320, 160, 225, 160]]
+  }
+]
