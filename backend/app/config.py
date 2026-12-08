@@ -49,10 +49,22 @@ class Settings(BaseSettings):
     # ------------------------------------------------------------------
     # CORS
     # ------------------------------------------------------------------
-    cors_origins: list[str] = [
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    ]
+    cors_origins: list[str] = Field(
+        default=[
+            "http://localhost:5173",
+            "http://127.0.0.1:5173",
+            "http://localhost:3000",
+            "http://127.0.0.1:3000",
+            "https://foodplate-vision-oz6t.vercel.app",
+        ],
+        alias="CORS_ORIGINS",
+        validation_alias="CORS_ORIGINS",
+    )
+    cors_origin_regex: str | None = Field(
+        default=r"^https://.*\.vercel\.app$",
+        alias="CORS_ORIGIN_REGEX",
+        validation_alias="CORS_ORIGIN_REGEX",
+    )
 
     # ------------------------------------------------------------------
     # Detection settings
