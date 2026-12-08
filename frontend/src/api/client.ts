@@ -1,4 +1,10 @@
-export const BASE = '/api';
+const configuredBase =
+  import.meta.env.VITE_API_BASE_URL?.trim() ||
+  import.meta.env.VITE_API_URL?.trim();
+
+export const BASE = (
+  configuredBase && configuredBase.length > 0 ? configuredBase : '/api'
+).replace(/\/+$/, '');
 
 export async function apiFetch<T>(
   input: RequestInfo,
